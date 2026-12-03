@@ -1,8 +1,8 @@
 INTRO | 0:00-0:20 | SLIDE 1
-ScopePay helps small renovation firms agree on extra work before they start. The homeowner sees the price, schedule, and the same shared record.
+ScopePay helps renovation firms get extra work approved and paid before they start. So a small request doesn't become a surprise bill.
 
 INTRO | 0:00-0:20 | SLIDE 2
-It's for Singapore renovation firms and homeowners. Here's a fictional kitchen project, with rules review and simulated payments.
+Can we add lights under the cabinets? The homeowner needs a clear price and schedule. Here's our fictional example, with simulated payments.
 
 EXAMPLE | 0:20-1:20 | SLIDE 3
 The original agreement is a thousand Singapore dollars for one kitchen installation stage. Jamie then asks for under-cabinet LED lighting. We compare the request with the agreed cabinet installation and finish.
@@ -14,4 +14,4 @@ EXAMPLE | 0:20-1:20 | SLIDE 5
 Export the payment and variation records for bookkeeping review, with no automatic posting or tax invoices. The demo's sixty-five-dollar allocation is before processing and Connect costs. A Stripe balance isn't a bank payout.
 
 BUSINESS | 1:20-2:00 | SLIDE 6
-We'd test a twenty-dollar, two-week pilot for the renovation firm, covering up to five variations. Five paying firms would make our first hundred dollars before costs. That's a future target, not sales we've made; billing isn't built, and demand isn't validated. We'd contact three renovation firms through their public business contacts, ask about their last variation, and try the exports with their bookkeeper. Then we'd test the pilot offer and measure willingness to pay. Built by Anish, Abel, Clemen and Sai Yong. Try ScopePay at the link.
+We'd test a twenty-dollar, two-week pilot for up to five variations, as an alternative to the demo's five-percent fee. Five paying firms would make our first hundred dollars before costs. That's our next experiment. We haven't made sales, and pilot billing isn't built yet. We'd contact three firms through public business contacts, discuss their last variation, and try the exports with their bookkeeper. Then we'd measure approval time, follow-up effort, and willingness to pay. Built by Anish, Abel, Clemen and Sai Yong. Try ScopePay at the link.

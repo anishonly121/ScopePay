@@ -4,6 +4,10 @@ ScopePay helps small renovation firms get extra work approved and paid for befor
 
 [Try the app](https://scopepay-lac.vercel.app/) · [Slides and illustrated two-minute preview](https://scopepay-lac.vercel.app/pitch/index.html)
 
+[![ScopePay — extra work, clearly agreed](public/pitch/slides/slide-1.png)](https://scopepay-lac.vercel.app/pitch/index.html)
+
+[Watch the 28-second animated story](https://scopepay-lac.vercel.app/pitch/index.html#story) · [Download the editable pitch deck](https://scopepay-lac.vercel.app/pitch/scopepay-pitch-final.pptx)
+
 A hackathon prototype for small Singapore residential renovation and interior-design firms. The homeowner reviews extra scope, price and schedule impact before approving a separate payment. Both sides can keep the same downloadable agreement.
 
 ## What it does

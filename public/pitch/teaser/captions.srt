@@ -1,0 +1,35 @@
+1
+00:00:00,450 --> 00:00:02,284
+Can we add lights under the cabinets?
+
+2
+00:00:02,683 --> 00:00:04,870
+A small request needs a clear agreement.
+
+3
+00:00:05,264 --> 00:00:08,973
+ScopePay brings the extra work, price and schedule together.
+
+4
+00:00:09,367 --> 00:00:11,066
+The contractor sets the quote.
+
+5
+00:00:11,460 --> 00:00:13,172
+The homeowner approves the quote,
+
+6
+00:00:13,579 --> 00:00:15,617
+then makes a separate simulated payment.
+
+7
+00:00:16,011 --> 00:00:20,414
+Both sides keep the same approval and payment record, ready to check later.
+
+8
+00:00:20,808 --> 00:00:22,982
+Clear extras. Clear agreement.
+
+9
+00:00:23,376 --> 00:00:24,286
+Try ScopePay.

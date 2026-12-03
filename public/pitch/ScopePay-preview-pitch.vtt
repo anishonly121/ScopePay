@@ -1,20 +1,20 @@
 WEBVTT
 
 1
-00:00:00.350 --> 00:00:04.338
-ScopePay helps small renovation firms agree on extra work before they start.
+00:00:00.350 --> 00:00:05.228
+ScopePay helps renovation firms get extra work approved and paid before they start.
 
 2
-00:00:04.681 --> 00:00:08.157
-The homeowner sees the price, schedule, and the same shared record.
+00:00:05.626 --> 00:00:08.398
+So a small request doesn't become a surprise bill.
 
 3
-00:00:10.350 --> 00:00:13.312
-It's for Singapore renovation firms and homeowners.
+00:00:10.350 --> 00:00:12.184
+Can we add lights under the cabinets?
 
 4
-00:00:13.710 --> 00:00:18.330
-Here's a fictional kitchen project, with rules review and simulated payments.
+00:00:12.583 --> 00:00:18.534
+The homeowner needs a clear price and schedule. Here's our fictional example, with simulated payments.
 
 5
 00:00:20.350 --> 00:00:25.486
@@ -57,25 +57,25 @@ The demo's sixty-five-dollar allocation is before processing and Connect costs.
 A Stripe balance isn't a bank payout.
 
 15
-00:01:20.350 --> 00:01:26.931
-We'd test a twenty-dollar, two-week pilot for the renovation firm, covering up to five variations.
+00:01:20.350 --> 00:01:27.999
+We'd test a twenty-dollar, two-week pilot for up to five variations, as an alternative to the demo's five-percent fee.
 
 16
-00:01:27.378 --> 00:01:31.761
+00:01:28.440 --> 00:01:32.770
 Five paying firms would make our first hundred dollars before costs.
 
 17
-00:01:32.198 --> 00:01:38.613
-That's a future target, not sales we've made; billing isn't built, and demand isn't validated.
+00:01:33.202 --> 00:01:38.782
+That's our next experiment. We haven't made sales, and pilot billing isn't built yet.
 
 18
-00:01:39.050 --> 00:01:48.372
-We'd contact three renovation firms through their public business contacts, ask about their last variation, and try the exports with their bookkeeper.
+00:01:39.214 --> 00:01:47.413
+We'd contact three firms through public business contacts, discuss their last variation, and try the exports with their bookkeeper.
 
 19
-00:01:48.809 --> 00:01:52.454
-Then we'd test the pilot offer and measure willingness to pay.
+00:01:47.845 --> 00:01:52.651
+Then we'd measure approval time, follow-up effort, and willingness to pay.
 
 20
-00:01:52.890 --> 00:01:58.131
+00:01:53.083 --> 00:01:58.261
 Built by Anish, Abel, Clemen and Sai Yong. Try ScopePay at the link.
