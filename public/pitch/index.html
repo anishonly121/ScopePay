@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a2540">
+  <meta name="description" content="ScopePay’s two-minute illustrated preview: agree on extra work, price and schedule, keep a shared record, and export records for bookkeeping review.">
+  <title>ScopePay · Project pitch</title>
+  <style>
+    :root { color-scheme: light; --navy:#0a2540; --muted:#536278; --violet:#635bff; --line:#dfe5ee; --subtle:#f6f8fb; }
+    * { box-sizing:border-box; }
+    html { scroll-padding-top:1.5rem; }
+    body { margin:0; background:#fff; color:var(--navy); font:1rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; -webkit-font-smoothing:antialiased; }
+    a { color:#5145cc; text-underline-offset:.2em; }
+    a:hover { color:var(--navy); }
+    a:focus-visible, video:focus-visible, summary:focus-visible { outline:3px solid var(--violet); outline-offset:5px; }
+    .shell { width:min(100% - 3rem,70rem); margin-inline:auto; }
+    .skip { position:absolute; z-index:10; top:-5rem; left:1rem; padding:.6rem 1rem; background:var(--navy); color:white; }
+    .skip:focus { top:1rem; color:white; }
+    header { border-bottom:1px solid var(--line); }
+    .header-inner { min-height:5rem; display:flex; align-items:center; justify-content:space-between; gap:1.25rem; padding-block:1rem; }
+    .brand { display:inline-flex; align-items:center; gap:.65rem; color:var(--navy); text-decoration:none; font-size:1.25rem; font-weight:700; letter-spacing:-.03em; }
+    .mark { width:2rem; height:2rem; display:grid; place-items:center; border-radius:.4rem; background:var(--violet); color:white; font-size:1.25rem; }
+    nav { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1.3rem; }
+    nav a { font-size:.875rem; font-weight:600; text-decoration:none; }
+    .app-link { padding:.5rem .85rem; border-radius:.35rem; color:#fff; background:var(--navy); }
+    .app-link:hover { color:#fff; background:#193e63; }
+    .intro { padding:4.5rem 0 3rem; max-width:52rem; }
+    .eyebrow { margin:0 0 .85rem; color:#5145cc; font-size:.875rem; font-weight:700; }
+    h1 { margin:0; font-size:clamp(2.2rem,5.6vw,4.25rem); line-height:1.1; letter-spacing:-.045em; font-weight:700; }
+    .lead { max-width:43rem; margin:1.35rem 0; color:var(--muted); font-size:clamp(1.0625rem,2vw,1.25rem); line-height:1.6; }
+    .team { margin:0; font-size:.9375rem; color:var(--muted); }
+    .notice { display:flex; align-items:baseline; flex-wrap:wrap; gap:.25rem .6rem; margin-top:1.75rem; padding:1rem 1.2rem; background:var(--subtle); border-left:3px solid var(--violet); font-size:.9375rem; }
+    .notice strong { font-weight:650; }
+    section { margin-bottom:4rem; }
+    .section-title { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:.5rem 1.5rem; margin-bottom:1.25rem; }
+    h2 { margin:0; font-size:1.625rem; line-height:1.3; letter-spacing:-.025em; }
+    .section-title p { margin:0; color:var(--muted); font-size:.9375rem; }
+    video { display:block; width:100%; aspect-ratio:16/9; height:auto; background:var(--navy); border:1px solid var(--line); border-radius:.65rem; }
+    .video-note { max-width:55rem; margin:1rem 0; color:var(--muted); font-size:.9375rem; }
+    .downloads { display:flex; flex-wrap:wrap; gap:.65rem 1.4rem; padding:0; margin:1rem 0 0; list-style:none; }
+    .downloads a { font-size:.9375rem; font-weight:600; }
+    details { margin-top:1.5rem; padding:1rem 1.2rem; background:var(--subtle); border:1px solid var(--line); border-radius:.4rem; }
+    summary { cursor:pointer; font-weight:600; }
+    details p { margin:.9rem 0 0; }
+    .slide { overflow:hidden; margin:0 0 2rem; border:1px solid var(--line); border-radius:.65rem; background:#fff; }
+    .slide-image { display:block; background:var(--subtle); }
+    .slide img { display:block; width:100%; height:auto; aspect-ratio:16/9; }
+    figcaption { display:flex; align-items:flex-start; justify-content:space-between; gap:1.5rem; padding:1.3rem 1.5rem; border-top:1px solid var(--line); }
+    figcaption h3 { margin:0 0 .3rem; font-size:1.0625rem; line-height:1.4; }
+    figcaption p { margin:0; max-width:54rem; color:var(--muted); font-size:.9375rem; }
+    .full-size { flex-shrink:0; white-space:nowrap; font-size:.875rem; }
+    footer { border-top:1px solid var(--line); padding:1.8rem 0 2.25rem; color:var(--muted); font-size:.9375rem; }
+    .footer-inner { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.8rem 2rem; }
+    footer p { margin:0; }
+    @media (max-width:640px) {
+      .shell { width:calc(100% - 2rem); }
+      .header-inner { align-items:flex-start; flex-direction:column; gap:1rem; }
+      nav { gap:.75rem 1rem; }
+      .intro { padding:2.5rem 0 2rem; }
+      section { margin-bottom:2.75rem; }
+      figcaption { flex-direction:column; gap:.65rem; padding:1rem; }
+      .section-title { display:block; }
+      .section-title p { margin-top:.4rem; }
+    }
+    @media print { header nav, .video-section, .full-size, .skip { display:none; } .intro { padding:1rem 0; } .slide { break-inside:avoid; border-radius:0; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to pitch</a>
+  <header>
+    <div class="shell header-inner">
+      <a class="brand" href="#main" aria-label="ScopePay pitch"><span class="mark" aria-hidden="true">S</span>ScopePay</a>
+      <nav aria-label="Pitch navigation">
+        <a href="#video">Watch the preview</a>
+        <a href="#slides">Read the slides</a>
+        <a class="app-link" href="https://scopepay-lac.vercel.app/">Try the app</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <div class="intro">
+      <p class="eyebrow">Hack the Halls · Singapore · 3 December 2026</p>
+      <h1>Extra work.<br>Clearly agreed.</h1>
+      <p class="lead">ScopePay helps small renovation firms agree on extra work, price and schedule with homeowners before they start, then keep a shared record and export records for bookkeeping review.</p>
+      <p class="team">Anish, Abel, Clemen and Sai Yong</p>
+      <div class="notice"><strong>Prototype preview</strong><span>Fictional sample data, simulated payments and rules review.</span></div>
+    </div>
+
+    <section class="video-section" id="video" aria-labelledby="video-title">
+      <div class="section-title">
+        <h2 id="video-title">Watch the two-minute preview</h2>
+        <p>Narrated slides with captions</p>
+      </div>
+      <video controls playsinline preload="metadata" poster="slides/slide-1.png" aria-label="ScopePay illustrated project preview" aria-describedby="video-description">
+        <source src="ScopePay-preview-pitch.mp4" type="video/mp4">
+        <track kind="captions" src="ScopePay-preview-pitch.vtt" srclang="en" label="English">
+        Your browser cannot play this video. <a href="ScopePay-preview-pitch.mp4">Download the MP4 preview</a> or read the slides below.
+      </video>
+      <p class="video-note" id="video-description">An illustrated preview with synthetic narration, rather than a recording of a live payment. Captions are included in the picture, with an optional English caption track. No money moves in this preview.</p>
+      <ul class="downloads" aria-label="Pitch downloads">
+        <li><a href="https://youtu.be/VxIRzEnyZ_0">Watch on YouTube</a></li>
+        <li><a href="ScopePay-preview-pitch.mp4" download>Download video · MP4</a></li>
+        <li><a href="ScopePay-preview-pitch.srt" download>Download captions · SRT</a></li>
+        <li><a href="ScopePay-narration.txt" download>Download transcript · TXT</a></li>
+        <li><a href="scopepay-hackathon.pdf" download>Download slides · PDF</a></li>
+        <li><a href="scopepay-pitch-final.pptx" download>Download slides · PowerPoint</a></li>
+      </ul>
+      <details>
+        <summary>Read the video transcript</summary>
+        <p>ScopePay turns extra renovation requests into clear, approved changes. Scope, price and schedule stay in one shared record.</p>
+        <p>Built for small Singapore renovation firms and homeowners. This illustrated preview uses fictional data, scope rules and simulated payments.</p>
+        <p>Our example is a one-thousand-dollar kitchen carpentry installation stage. The homeowner asks for under-cabinet LED lighting. Scope rules compare that request with the agreed cabinet installation and finish.</p>
+        <p>The contractor sets a separate three-hundred-dollar quote for LED lighting. The schedule adds one working day after approval. The revised date is still to be agreed. The homeowner reviews scope, price and schedule together. They explicitly approve before continuing to payment. Both sides can download the same readable agreement and approval record. That helps reduce arguments over extras; it does not verify completed work.</p>
+        <p>Payments and variation CSVs support bookkeeping review, without automatic posting or tax invoices. The demo allocates sixty-five dollars before processing and Connect costs. Stripe balance is not bank payout.</p>
+        <p>The renovation firm would pay for a proposed twenty-dollar, two-week pilot covering up to five variations. Five paying firms would make our first hundred dollars before costs. This is a future experiment, not validated demand or sales. Pilot billing is not implemented or validated yet. We would contact three renovation firms using publicly listed business contacts. Ask about their last variation, review the CSV with a bookkeeper, then test a paid pilot. We would measure approval time and willingness to pay before expanding. ScopePay was built by Anish, Abel, Clemen and Sai Yong. Try the demo using the link.</p>
+      </details>
+    </section>
+
+    <section id="slides" aria-labelledby="slides-title">
+      <div class="section-title">
+        <h2 id="slides-title">The pitch, at your pace</h2>
+        <p>Six slides · Open any image to zoom</p>
+      </div>
+      <figure class="slide">
+        <a class="slide-image" href="slides/slide-1.png" aria-label="Open the introduction slide at full size"><img src="slides/slide-1.png" width="1280" height="720" loading="lazy" decoding="async" alt="ScopePay helps small renovation firms get extra work approved and paid for before starting. Simulated payments and rules review. Team: Anish, Abel, Clemen and Sai Yong."></a>
+        <figcaption><div><h3>ScopePay</h3><p>A shared agreement for extra renovation work. This hackathon prototype uses simulated payments and rules review.</p></div><a class="full-size" href="slides/slide-1.png">Open full size</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <a class="slide-image" href="slides/slide-2.png" aria-label="Open the problem slide at full size"><img src="slides/slide-2.png" width="1280" height="720" loading="lazy" decoding="async" alt="A homeowner asks to add under-cabinet LED lighting. The renovation firm needs to clarify what work changes, what it costs and whether the date changes."></a>
+        <figcaption><div><h3>A change needs a clear agreement</h3><p>The proposed audience is small residential renovation firms in Singapore. The target and problem remain hypotheses; customer demand has not been validated.</p></div><a class="full-size" href="slides/slide-2.png">Open full size</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <a class="slide-image" href="slides/slide-3.png" aria-label="Open the workflow slide at full size"><img src="slides/slide-3.png" width="1280" height="720" loading="lazy" decoding="async" alt="Fictional S$1,000 kitchen installation stage: the contractor quotes a lighting variation, the homeowner approves the work, price and schedule, then payment is collected separately."></a>
+        <figcaption><div><h3>Quote, approve, collect</h3><p>The original stage covers cabinet installation, finish checks, alignment and handover. A person reviews the extra request and sets the quote; payment is simulated.</p></div><a class="full-size" href="slides/slide-3.png">Open full size</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <a class="slide-image" href="slides/slide-4.png" aria-label="Open the approval example at full size"><img src="slides/slide-4.png" width="1280" height="720" loading="lazy" decoding="async" alt="Fictional Northline Interiors and Jamie Tan example: a S$300 LED lighting variation adds one working day after approval to a S$1,000 installation stage. Revised date to be agreed. Both sides can download the same scope, cost, schedule and approval record."></a>
+        <figcaption><div><h3>One agreement both sides can keep</h3><p>The homeowner reviews the S$300 variation and one extra working day before approving and paying. The revised date still needs agreement. Both sides can download a readable record of the scope and recorded approvals.</p></div><a class="full-size" href="slides/slide-4.png">Open full size</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <a class="slide-image" href="slides/slide-5.png" aria-label="Open the records and payment model slide at full size"><img src="slides/slide-5.png" width="1280" height="720" loading="lazy" decoding="async" alt="Payments and variation-register CSV exports for bookkeeping review. In the S$1,300 example, the demo allocates S$1,235 to the firm and S$65 to ScopePay before processing and Connect costs. A Stripe balance allocation is separate from bank payout."></a>
+        <figcaption><div><h3>Records for bookkeeping review</h3><p>Payments and variation-register CSVs include references for review and mapping into a bookkeeping tool. They do not post entries automatically or provide tax invoices. The example 5% allocation is S$65 before processing and Connect costs; processing fees and bank payouts are not verified.</p></div><a class="full-size" href="slides/slide-5.png">Open full size</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <a class="slide-image" href="slides/slide-6.png" aria-label="Open the business experiment slide at full size"><img src="slides/slide-6.png" width="1280" height="720" loading="lazy" decoding="async" alt="Proposed S$20 two-week pilot for up to five variation orders. Five paid pilots would make S$100 before costs. First step: contact three renovation firms through public business contacts, ask about their last variation and try the CSV with their bookkeeper. No interviews or commitments yet; pilot billing is not implemented."></a>
+        <figcaption><div><h3>Test willingness to pay</h3><p>Contact three firms through public business contacts, ask about their last variation, try the CSV with their bookkeeper and test a proposed S$20 pilot. Five paying firms would make S$100 before costs. Pilot billing is not implemented, and demand is unvalidated; the example 5% allocation is separate.</p></div><a class="full-size" href="slides/slide-6.png">Open full size</a></figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner"><p>ScopePay · Anish, Abel, Clemen and Sai Yong</p><p><a href="https://scopepay-lac.vercel.app/">Open the app</a> · <a href="#main">Back to top</a></p></div>
+  </footer>
+</body>
+</html>

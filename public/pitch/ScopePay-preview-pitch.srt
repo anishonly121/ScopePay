@@ -1,0 +1,103 @@
+1
+00:00:00,250 --> 00:00:05,346
+ScopePay turns extra renovation requests into clear, approved changes.
+
+2
+00:00:05,466 --> 00:00:09,265
+Scope, price and schedule stay in one shared record.
+
+3
+00:00:10,250 --> 00:00:13,947
+Built for small Singapore renovation firms and homeowners.
+
+4
+00:00:14,067 --> 00:00:19,265
+This illustrated preview uses fictional data, scope rules and simulated payments.
+
+5
+00:00:20,250 --> 00:00:25,331
+Our example is a one-thousand-dollar kitchen carpentry installation stage.
+
+6
+00:00:25,451 --> 00:00:28,891
+The homeowner asks for under-cabinet LED lighting.
+
+7
+00:00:29,011 --> 00:00:34,234
+Scope rules compare that request with the agreed cabinet installation and finish.
+
+8
+00:00:35,250 --> 00:00:39,666
+The contractor sets a separate three-hundred-dollar quote for LED lighting.
+
+9
+00:00:39,786 --> 00:00:43,116
+The schedule adds one working day after approval.
+
+10
+00:00:43,236 --> 00:00:46,034
+The revised date is still to be agreed.
+
+11
+00:00:46,154 --> 00:00:50,290
+The homeowner reviews scope, price and schedule together.
+
+12
+00:00:50,410 --> 00:00:53,946
+They explicitly approve before continuing to payment.
+
+13
+00:00:54,066 --> 00:00:58,500
+Both sides can download the same readable agreement and approval record.
+
+14
+00:00:58,620 --> 00:01:04,155
+That helps reduce arguments over extras; it does not verify completed work.
+
+15
+00:01:05,250 --> 00:01:11,746
+Payments and variation CSVs support bookkeeping review, without automatic posting or tax invoices.
+
+16
+00:01:11,866 --> 00:01:16,440
+The demo allocates sixty-five dollars before processing and Connect costs.
+
+17
+00:01:16,560 --> 00:01:19,253
+Stripe balance is not bank payout.
+
+18
+00:01:20,250 --> 00:01:26,307
+The renovation firm would pay for a proposed twenty-dollar, two-week pilot covering up to five variations.
+
+19
+00:01:26,427 --> 00:01:30,440
+Five paying firms would make our first hundred dollars before costs.
+
+20
+00:01:30,560 --> 00:01:34,711
+This is a future experiment, not validated demand or sales.
+
+21
+00:01:34,831 --> 00:01:38,096
+Pilot billing is not implemented or validated yet.
+
+22
+00:01:38,216 --> 00:01:42,813
+We would contact three renovation firms using publicly listed business contacts.
+
+23
+00:01:42,933 --> 00:01:48,852
+Ask about their last variation, review the CSV with a bookkeeper, then test a paid pilot.
+
+24
+00:01:48,972 --> 00:01:52,672
+We would measure approval time and willingness to pay before expanding.
+
+25
+00:01:52,792 --> 00:01:56,899
+ScopePay was built by Anish, Abel, Clemen and Sai Yong.
+
+26
+00:01:57,019 --> 00:01:59,137
+Try the demo using the link.

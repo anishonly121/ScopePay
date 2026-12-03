@@ -1,0 +1,17 @@
+INTRO | 0:00-0:20 | SLIDE 1
+ScopePay turns extra renovation requests into clear, approved changes. Scope, price and schedule stay in one shared record.
+
+INTRO | 0:00-0:20 | SLIDE 2
+Built for small Singapore renovation firms and homeowners. This illustrated preview uses fictional data, scope rules and simulated payments.
+
+EXAMPLE | 0:20-1:20 | SLIDE 3
+Our example is a one-thousand-dollar kitchen carpentry installation stage. The homeowner asks for under-cabinet LED lighting. Scope rules compare that request with the agreed cabinet installation and finish.
+
+EXAMPLE | 0:20-1:20 | SLIDE 4
+The contractor sets a separate three-hundred-dollar quote for LED lighting. The schedule adds one working day after approval. The revised date is still to be agreed. The homeowner reviews scope, price and schedule together. They explicitly approve before continuing to payment. Both sides can download the same readable agreement and approval record. That helps reduce arguments over extras; it does not verify completed work.
+
+EXAMPLE | 0:20-1:20 | SLIDE 5
+Payments and variation CSVs support bookkeeping review, without automatic posting or tax invoices. The demo allocates sixty-five dollars before processing and Connect costs. Stripe balance is not bank payout.
+
+BUSINESS | 1:20-2:00 | SLIDE 6
+The renovation firm would pay for a proposed twenty-dollar, two-week pilot covering up to five variations. Five paying firms would make our first hundred dollars before costs. This is a future experiment, not validated demand or sales. Pilot billing is not implemented or validated yet. We would contact three renovation firms using publicly listed business contacts. Ask about their last variation, review the CSV with a bookkeeper, then test a paid pilot. We would measure approval time and willingness to pay before expanding. ScopePay was built by Anish, Abel, Clemen and Sai Yong. Try the demo using the link.

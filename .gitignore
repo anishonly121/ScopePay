@@ -1,0 +1,27 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+*.tsbuildinfo
+coverage/
+
+.env*.local
+
+# Local credentials, build output, hosting linkage and private working files.
+work/
+.codex/
+.agents/
+.openai/
+*.private.*
+*.pem
+*.key
+*.p12
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+
+# Internal organiser/team coordination is kept outside the public repository.
+docs/SUBMISSION.md
+docs/TEAM-REVIEW.md
