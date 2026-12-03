@@ -13,6 +13,7 @@ import {
   Link2,
   Menu,
   MessageSquare,
+  Play,
   Plus,
   RefreshCw,
   Search,
@@ -395,15 +396,25 @@ export function Workspace() {
                 {projectView
                   ? "Manage the agreement, additional work and payment record."
                   : workspace.view === "overview"
-                    ? "Your projects, approvals and payments at a glance."
+                    ? "Get extra work approved and paid before it starts. Keep the price, schedule and shared record together."
                     : workspace.view === "projects"
                       ? "Keep the work, the agreement and the payment together."
                       : workspace.view === "requests"
                         ? "Additional work, with a clear price and client approval."
                         : workspace.view === "payments"
-                          ? "A complete ledger of payments and fee allocations."
+                          ? "Recorded payments and fee allocations, with references for review."
                           : "Manage payments, scope review and workspace preferences."}
               </p>
+              {!projectView && workspace.view === "overview" && (
+                <a
+                  className="sp-button small"
+                  href="/pitch/index.html"
+                  style={{ marginTop: 12, whiteSpace: "normal" }}
+                >
+                  <Play size={14} aria-hidden="true" />
+                  Watch the 2-minute pitch
+                </a>
+              )}
             </div>
             <div className="sp-page-heading-actions">
               <Button
@@ -720,7 +731,7 @@ function Overview({
           <p className="sp-description">
             {summary.count
               ? "Keep approvals and payments moving."
-              : "Take a project from agreement to payment in a few steps."}
+              : "Agree on the scope, then approve and pay for each addition separately."}
           </p>
           {summary.count > 0 ? (
             <div className="sp-next-action-list">

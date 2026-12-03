@@ -16,13 +16,15 @@ Next, we would contact three firms through public business channels, discuss the
 
 Use [the two-minute pitch](TWO-MINUTE-PITCH.md) and [demo script](DEMO-SCRIPT.md).
 
+For the live 60-second cut, finish on **Download agreement**. Open the readable file and show the scope, price, schedule note and recorded approval that both homeowner and firm can keep.
+
 ## Questions
 
 **Why either side?** The proposed value is less ambiguity for homeowners and less follow-up for firms. Time savings, willingness to pay and switching costs remain unvalidated.
 
-**Why Stripe Connect?** Implemented sandbox code creates a separate Checkout purchase for an approved variation, allocates the provider share to a connected account and retains an application fee. Sandbox setup is authorised; authentication and end-to-end verification remain outstanding. Preview payments are simulated; an allocation is not a bank payout.
+**Why Stripe Connect?** Implemented sandbox code creates a separate Checkout purchase for an approved variation, allocates the provider share to a connected account and retains an application fee. The Singapore test platform, connected test seller and hosted snapshot webhook are configured. The seller's transfer and payout capabilities remain restricted; hosted onboarding awaits a manual hCaptcha step. End-to-end payment, application-fee, transfer and webhook verification is pending. Preview payments are simulated; an allocation is not a bank payout.
 
-**How does it make money?** The prototype applies 5%. S$1,300 simulated volume gives S$65 platform allocation and S$1,235 provider allocation before processing/Connect costs, not net profit. A hypothetical S$20 two-week pilot covering up to five variations would test alternative pricing; five paying firms would be S$100 before costs. No pilot billing, sales or validated pricing are claimed.
+**How does it make money?** The prototype applies 5%. S$1,300 simulated volume gives S$65 platform allocation and S$1,235 provider allocation before processing/Connect costs, not net profit. A hypothetical S$20 two-week pilot covering up to five variations would test an alternative to that 5% fee; five paying firms would be S$100 before costs. Pilot billing is not implemented, and no sales or validated pricing are claimed.
 
 **Accounting integration?** Payment-allocation and variation-register CSVs support review and mapping with a bookkeeper. There is no native Xero/QuickBooks import, automatic posting, tax invoice or balanced ledger. See [accounting and records](ACCOUNTING-AND-RECORDS.md).
 

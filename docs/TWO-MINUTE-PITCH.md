@@ -18,13 +18,13 @@ We compare that request with the agreed work using labelled scope rules. The fir
 
 The homeowner sees the work, cost and schedule note, explicitly approves, then makes a separate payment. This demonstration is simulated; no money moves.
 
-Both sides can download and print the same agreement record, including changes, approvals and payment references. The firm can also export payments and the variation register to review with its bookkeeper. Those files do not automatically post accounts or create tax invoices.
+The firm can export payments and variations for bookkeeper review, without automatic posting or tax invoices. To finish, choose Download agreement: both sides can print the same scope, price, schedule note, approval and payment references. It is one agreement they can both keep.
 
 ## 1:20–2:00 — Pricing and the first customer
 
 The firm would be the paying customer. We would test a S$20 two-week pilot covering up to five variations. Five paying firms would be our first S$100 before costs; we have no sales yet.
 
-We would contact three small firms through their public business contacts, review their last real variation, and ask their bookkeeper to check our CSVs. We would measure approval time, follow-up effort and willingness to renew. Pilot billing is not built. The prototype's 5% fee is a separate pricing hypothesis.
+We would contact three small firms through their public business contacts, review their last real variation, and ask their bookkeeper to check our CSVs. We would measure approval time, follow-up effort and willingness to renew. This pilot tests an alternative to the prototype's 5% fee; pilot billing is not built.
 
 ## Operator notes — do not read aloud
 
@@ -32,7 +32,7 @@ We would contact three small firms through their public business contacts, revie
 - **Back to workspace** → **Payments** or **Change orders** → **Accounting exports** shows both CSVs for the selected mode.
 - A new completion date still needs agreement. The record does not guarantee a legal/dispute outcome.
 - At 5%, S$1,300 simulated volume gives S$65 platform allocation and S$1,235 provider allocation before processing/Connect costs; these are not net profit or verified bank payouts.
-- Stripe sandbox configuration is actively proceeding: a sandbox/model and snapshot webhook are saved, secret Production settings are saved and deployment is in progress. A connected seller and end-to-end test are still pending. Do not claim a completed Stripe payment, live AI or native accounting integration.
+- The Singapore test platform, connected test seller and hosted snapshot webhook are configured. Transfer and payout capabilities remain restricted, and hosted onboarding awaits manual hCaptcha. End-to-end payment, fee, transfer and webhook verification is pending. Do not claim a completed Stripe payment, live AI or native accounting integration.
 - The organiser portal says no Stripe account, live checkout or actual sales are required. Keep simulation labels truthful.
 - Outreach, interviews, bookkeeper review and the pilot are proposed, not completed. The S$20 pilot tests alternative pricing, not another fee on top of 5%.
 
